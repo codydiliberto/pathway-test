@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <rect width="800" height="400" fill="#7c0a02"/>
+  <rect x="40" y="40" width="720" height="320" rx="20" fill="#ffffff"/>
+  <text x="400" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" fill="#7c0a02" font-weight="700">GitHub Pages Test</text>
+  <text x="400" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#333333">If this image loads, asset paths are working.</text>
+</svg>
